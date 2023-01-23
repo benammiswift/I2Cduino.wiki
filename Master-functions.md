@@ -1,1 +1,0 @@
-Functions intended for use on the Master device
